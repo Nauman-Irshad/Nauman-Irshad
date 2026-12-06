@@ -106,6 +106,18 @@ Worked on CT-based liver cancer detection using Modified U-Net and gait-based Hu
 
 [View awards and certificates](https://nauman-irshad.github.io/GitHub-Pages-Live-websites/research-portfolio/awards/)
 
+## Research activities and achievements
+
+### HEC NRPU — Smart Water Quality Evaluation
+Research team and project presentation on explainable AI for water quality, climate and urbanization challenges.
+
+<img src="https://raw.githubusercontent.com/Nauman-Irshad/GitHub-Pages-Live-websites/main/research-portfolio/assets/hec-webinar.png" alt="Smart Water Quality Evaluation research event" width="650">
+
+### Harvard Business School × UCP competition
+Second runner-up — PKR 5,000 team prize.
+
+<img src="https://raw.githubusercontent.com/Nauman-Irshad/GitHub-Pages-Live-websites/main/research-portfolio/assets/hbs-ucp-award-original.png" alt="Team receiving the second runner-up award" width="500">
+
 ## Connect
 
 - [Academic website](https://nauman-irshad.github.io/GitHub-Pages-Live-websites/research-portfolio/)
