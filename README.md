@@ -14,7 +14,7 @@ I am open to international research collaborations, research internships and ful
 
 ## Research experience
 
-### Associate Researcher — Smart Water Quality Evaluation (SWQE)
+### Associate Researcher  Smart Water Quality Evaluation (SWQE)
 **University of Central Punjab | October 2026 – Present**
 
 [Project website](https://swqe.vercel.app/)
