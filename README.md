@@ -27,7 +27,7 @@ My contributions include data preprocessing, exploratory analysis, feature engin
 
 **Research team:** Noor Fatima, Anam Arshad, Nauman Irshad Ali Shah and Muhammad Hassan Wasif.
 
-### Research Assistant — Center for Emerging Network Technologies (CENT Lab)
+### Research Assistant: Center for Emerging Network Technologies (CENT Lab)
 **University of Central Punjab | October 2025 – September 2026**
 
 [Lab website](https://sites.google.com/view/cent-lab/)
@@ -44,11 +44,11 @@ Worked on CT-based liver cancer detection using Modified U-Net and gait-based Hu
 
 | Research work | Venue / status |
 | --- | --- |
-| LightTwin: Lightweight Spatio-Temporal Reconstruction for Traffic Digital Twins under Sensor Outages | IEEE ICECER 2026, Türkiye — accepted; second author |
-| Machine Learning-Assisted Reliability-Aware Digital Twin Synchronization for Resource-Constrained IoT Sensor Networks | JEPCS, 2026 — published; second author |
-| Confound-Aware and Reliability-Centered Evaluation of Gait-Based Huntington’s Disease Classification | Biomedical Physics & Engineering Express — submitted |
-| Digital Twin-Assisted Semantic Duplication Control and Energy-Aware Federated Reinforcement Learning for Intelligent Transportation Systems | International Journal of Sensor Networks — submitted |
-| Crop Disease Detection Using ResNet50 Deep Learning Approach for Agricultural Intelligence with Explainable AI (XAI) | Agri Asia International Conference 2026 — poster presentation |
+| LightTwin: Lightweight Spatio-Temporal Reconstruction for Traffic Digital Twins under Sensor Outages | IEEE ICECER 2026, Türkiye: accepted; second author |
+| Machine Learning-Assisted Reliability-Aware Digital Twin Synchronization for Resource-Constrained IoT Sensor Networks | JEPCS, 2026: published; second author |
+| Confound-Aware and Reliability-Centered Evaluation of Gait-Based Huntington’s Disease Classification | Biomedical Physics & Engineering Express: submitted |
+| Digital Twin-Assisted Semantic Duplication Control and Energy-Aware Federated Reinforcement Learning for Intelligent Transportation Systems | International Journal of Sensor Networks: submitted |
+| Crop Disease Detection Using ResNet50 Deep Learning Approach for Agricultural Intelligence with Explainable AI (XAI) | Agri Asia International Conference 2026: poster presentation |
 
 [Complete publication list](https://nauman-irshad.github.io/GitHub-Pages-Live-websites/research-portfolio/publications/) · [Published JEPCS article](https://jepcs.org/index.php/jepcs/article/view/3) · [LightTwin repository](https://github.com/Nauman-Irshad/LightTwin-)
 
@@ -95,26 +95,26 @@ Worked on CT-based liver cancer detection using Modified U-Net and gait-based Hu
 ## Certifications, honors and activities
 
 - Harvard Business School × UCP competition.
-- IBM / Coursera — Solving Problems with Creative and Critical Thinking (December 23, 2024).
+- IBM / Coursera: Solving Problems with Creative and Critical Thinking (December 23, 2024).
 - IEEE Computer Society – VIT membership (January–August 2023).
-- MATLAB Onramp — MathWorks.
-- IEEE CodeX — Bahria University Lahore.
-- SmartFitao AI — top seven of 120 projects, CUST Islamabad.
-- SmartFitao AI — project presentation at Lahore Chamber of Commerce and Industry.
-- Agri Asia International Conference 2026 — research poster and exhibitor.
-- JEPCS — reviewer certificate.
+- MATLAB Onramp: MathWorks.
+- IEEE CodeX: Bahria University Lahore.
+- SmartFitao AI: top seven of 120 projects, CUST Islamabad.
+- SmartFitao AI: project presentation at Lahore Chamber of Commerce and Industry.
+- Agri Asia International Conference 2026: research poster and exhibitor.
+- JEPCS: reviewer certificate.
 
 [View awards and certificates](https://nauman-irshad.github.io/GitHub-Pages-Live-websites/research-portfolio/awards/)
 
 ## Research activities and achievements
 
-### HEC NRPU — Smart Water Quality Evaluation
+### HEC NRPU: Smart Water Quality Evaluation
 Research team and project presentation on explainable AI for water quality, climate and urbanization challenges.
 
 <img src="https://raw.githubusercontent.com/Nauman-Irshad/GitHub-Pages-Live-websites/main/research-portfolio/assets/hec-webinar.png" alt="Smart Water Quality Evaluation research event" width="650">
 
 ### Harvard Business School × UCP competition
-Second runner-up — PKR 5,000 team prize.
+Second runner-up: PKR 5,000 team prize.
 
 <img src="https://raw.githubusercontent.com/Nauman-Irshad/GitHub-Pages-Live-websites/main/research-portfolio/assets/hbs-ucp-award-original.png" alt="Team receiving the second runner-up award" width="500">
 
